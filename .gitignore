@@ -1,0 +1,45 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+.mcp.json
+
+# Credentials, certificates & signing keys
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+credentials/
+
+# Dependencies & caches
+node_modules/
+.pnp
+.pnp.*
+.venv/
+venv/
+__pycache__/
+*.tsbuildinfo
+
+# Build outputs
+dist/
+build/
+out/
+web-build/
+.expo/
+.next/
+coverage/
+
+# IDE & OS metadata
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

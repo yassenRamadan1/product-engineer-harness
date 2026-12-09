@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@latest"],
+      "disabled": false,
+      "description": "Live, version-accurate official documentation lookup (prevents stale training data)"
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      },
+      "disabled": true,
+      "description": "Issues, PRs, branches, and code reviews — enable when working with GitHub workflows"
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"],
+      "disabled": true,
+      "description": "Live browser DOM, console, network, and UI verification — enable for frontend/web work"
+    },
+    "postgres": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres", "${DATABASE_READONLY_URL}"],
+      "disabled": true,
+      "description": "Read-only SQL schema & query inspection — never connect production write credentials by default"
+    }
+  }
+}
