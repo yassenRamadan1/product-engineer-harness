@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Product Engineer Harness — Monochrome Mascot Banner" width="100%" />
+</p>
+
 # Product Engineer Harness
 
 **A beginner-friendly, MIT-licensed agentic engineering template** for shipping real products with AI coding agents—combining living product/design docs, relentless pre-build discovery (`grill-me`), multi-agent coordination, lean MCP hygiene, context/memory optimization, and non-negotiable best-effort engineering rules.
@@ -68,6 +72,9 @@ New to agentic workflows? Start with [`docs/workflow/beginner-guide.md`](docs/wo
 
 ```text
 product-engineer-harness/
+├── assets/
+│   ├── banner.png                      # Monochrome editorial README hero banner
+│   └── mascot.png                      # Black-and-white Product Engineer mascot illustration
 ├── AGENTS.md                           # Universal agent contract (read first every session)
 ├── CLAUDE.md                           # Lightweight Claude Code entry pointer
 ├── PRODUCT.md                          # Users, purpose, brand, anti-references & scope
